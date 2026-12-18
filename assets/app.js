@@ -91,7 +91,7 @@
     wrap.innerHTML = S.projects.map(function (p) {
       var media = p.img
         ? '<img src="' + p.img + '" alt="' + p.t + '" loading="lazy" decoding="async">'
-        : (PLATE[p.cls] || '');
+        : (PLATE[p.cls] || '') + '<span class="badge">نموذج مبدئي</span>';
       return '<article class="proj ' + p.cls + '">' +
         '<div class="proj-in">' +
         '<div class="proj-text">' +
